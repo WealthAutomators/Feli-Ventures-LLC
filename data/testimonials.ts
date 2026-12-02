@@ -41,7 +41,7 @@ export const testimonials: Testimonial[] = [
     name: "Erin T.",
     rating: 5,
     text: "Really happy with the SilkStrand Collagen Hair Care Bundle. Shampoo + conditioner + treatment was the reason I chose it, and it lives up to it. For dry/damaged hair is a nice bonus.",
-    location: "Upper Marlboro, MD",
+    location: "Austin, TX",
   },
   {
     id: "7",
