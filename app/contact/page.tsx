@@ -42,7 +42,7 @@ export default function ContactPage() {
                 {
                   icon: MapPin,
                   label: "Address",
-                  value: `${businessAddress.street}, ${businessAddress.city}, ${businessAddress.state}`,
+                  value: `${businessAddress.street}, ${businessAddress.city}, ${businessAddress.state} ${businessAddress.zip}`,
                 },
                 { icon: Clock, label: "Hours", value: company.hours },
               ].map(({ icon: Icon, label, value }) => (
